@@ -32,7 +32,7 @@ export const data = [
         ans: 4,
     },
     {
-        question: "What is the name for the plastic tip on a shoelace? Aglet?",
+        question: "What is the name for the plastic tip on a shoelace?",
         option1: "Aglet",
         option2: "Manatee",
         option3: "Adam's Apple",
